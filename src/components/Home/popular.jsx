@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { ShoppingCart, ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useRouter } from "next/navigation";
 
 const products = [
@@ -32,6 +32,34 @@ const products = [
     desc: "Strong, bold and pure espresso shot.",
     price: "₹139",
     image: "/image/espresso.jpg",
+  },
+  {
+    id: 5,
+    name: "Flat White",
+    desc: "Smooth ristretto shots with velvety steamed milk.",
+    price: "₹179",
+    image: "/image/flat-white.jpg",
+  },
+  {
+    id: 6,
+    name: "Americano",
+    desc: "Rich espresso shots topped with hot water.",
+    price: "₹149",
+    image: "/image/americano.jpg",
+  },
+  {
+    id: 7,
+    name: "Irish Coffee",
+    desc: "Classic hot coffee paired with rich, creamy notes.",
+    price: "₹249",
+    image: "/image/irish-coffee.jpg",
+  },
+  {
+    id: 8,
+    name: "Hazelnut Frappé",
+    desc: "Blended iced coffee with premium hazelnut syrup.",
+    price: "₹219",
+    image: "/image/hazelnut-frappe.jpg",
   },
 ];
 
@@ -115,12 +143,12 @@ const Popular = () => {
                       {item.price}
                     </span>
 
-                    {/* Cart Button */}
+                    {/* Buy Now Button */}
                     <button
                       onClick={() => router.push(`/order?id=${item.id}`)}
-                      className="w-11 h-11 rounded-full border border-[#8a6245] flex items-center justify-center text-[#d5a679] hover:bg-[#c68b59] hover:text-white transition"
+                      className="px-5 py-2.5 rounded-full border border-[#8a6245] text-sm font-medium text-[#d5a679] hover:bg-[#c68b59] hover:text-white transition-all duration-200"
                     >
-                      <ShoppingCart size={20} />
+                      Buy Now
                     </button>
                   </div>
                 </div>
