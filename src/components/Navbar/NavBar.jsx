@@ -49,7 +49,7 @@ const NavBar = () => {
           <Link href="/menu" className="text-[#f5ebd9] hover:text-[#c68b59] text-sm font-medium transition opacity-80 hover:opacity-100">
             Our Menu
           </Link>
-          <Link href="/#about" className="text-[#f5ebd9] hover:text-[#c68b59] text-sm font-medium transition opacity-80 hover:opacity-100">
+          <Link href="/aboutus" className="text-[#f5ebd9] hover:text-[#c68b59] text-sm font-medium transition opacity-80 hover:opacity-100">
             About Us
           </Link>
           <Link href="/#contact" className="text-[#f5ebd9] hover:text-[#c68b59] text-sm font-medium transition opacity-80 hover:opacity-100">
